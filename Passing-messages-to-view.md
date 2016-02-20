@@ -1,6 +1,6 @@
 # Passing messages to views #
 
-* ## if you stay in page use view parameter ##
+## if you stay in page use view parameter ##
 
 
 ```java
@@ -23,7 +23,7 @@ return badRequest(views.html.registration.render(Messages.get("registration.not.
 
 
 
-* ## if you redirect use flash scope messages ##
+## if you redirect use flash scope messages ##
 
 
 ```java
@@ -43,4 +43,4 @@ return redirect(routes.Application.index());
 }
 ```
 
-* ## if you need more durational messages use session scope. Same like flash just use scope instead keyword scope. ##
+## if you need more durational messages use session scope. Same like flash just use scope instead keyword scope. ##
