@@ -47,4 +47,6 @@ In @With anotation ca be 1 .. N interceptors.
 
 ## Result ##
 
+
+
 ![intresult.png](https://bitbucket.org/repo/Xdga8g/images/95455508-intresult.png)
