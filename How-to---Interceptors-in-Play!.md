@@ -5,8 +5,7 @@
 
 This interceptor for example measure performance.
 
-```
-#!java
+```java
 
 package core.pl;
 
