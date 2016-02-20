@@ -45,7 +45,7 @@ public class ShowCasesController extends Controller {
 
 ```scala
 
-GET         /printConf                        @controllers.ShowCasesController.printConf()
+GET    /printConf          @controllers.ShowCasesController.printConf()
 ```
 
 
