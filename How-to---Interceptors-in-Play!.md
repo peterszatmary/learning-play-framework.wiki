@@ -40,8 +40,7 @@ on method level = for one controller method
 
 In @With anotation ca be 1 .. N interceptors.
 
-```
-#!java
+```java
 
 @With(LogPerformanceInterceptor.class)
 ```
