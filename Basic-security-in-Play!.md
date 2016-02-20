@@ -138,6 +138,6 @@ You can see better here :
 
 ![Security unauthorized](https://github.com/peterszatmary/learning-play-framework/blob/master/images/security/unauthorized-play.png)
 
-* **How i tested**
+* **How i tested it**
 
 * i added @RequireCSRFCheck to method but in wiew i dont added @helper.CSRF (can be OK ?)
