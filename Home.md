@@ -1,7 +1,7 @@
 Welcome to the learning-play-framework wiki!
 
 
-# Play! Howto-s with codes #
+# Play! Howto-s with code #
 
 * [How to - MongoDB + Kundera]()
 * [How to - Interceptors in Play]()
