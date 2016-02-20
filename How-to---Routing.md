@@ -10,7 +10,7 @@ In play you can use 2 routing styles.
 
 ```scala
 
-GET         /printConf                        controllers.ShowCasesController.printConf
+GET    /printConf       controllers.ShowCasesController.printConf
 ```
 
 
