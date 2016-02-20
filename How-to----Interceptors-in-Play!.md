@@ -49,4 +49,4 @@ In @With anotation ca be 1 .. N interceptors.
 
 
 
-![intresult.png](https://bitbucket.org/repo/Xdga8g/images/95455508-intresult.png)
+![interceptors in Play](https://github.com/peterszatmary/learning-play-framework/blob/master/images/play-interceptors.png)
