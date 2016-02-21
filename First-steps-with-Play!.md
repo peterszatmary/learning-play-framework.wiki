@@ -14,7 +14,7 @@ you need in first place install [Scala plugin](https://plugins.jetbrains.com/plu
 
 # Hello world Play app
 
-* [download the activator](https://www.playframework.com/download)
-* create new project : go first to directory where you want create your app. Then run **activator new** and follow prompts.
-* run server with application : from same directory like in step 2 run ** activator run **
-* go to http://localhost:9000 this is the default location of your Play! app
+* [**download the activator**](https://www.playframework.com/download)
+* **create new project** : go first to directory where you want create your app. Then run _activator new_ and follow prompts.
+* **run server with application** : from same directory like in step 2 run _activator run_
+* **taste the new app** : go to http://localhost:9000 this is the default location of your Play! app
