@@ -15,7 +15,9 @@ This post will cover first possibility with SBT plugin.
 
 On my computer (Linux) : 
 
-_sudo apt-get install jenkins_
+```shell
+sudo apt-get install jenkins
+```
 
 * **Jenkins : run it.**
 
@@ -23,7 +25,9 @@ Jenkins is just war package so you can run it with java command. You just need t
 
 On my computer (Linux) : 
 
-_java -jar /usr/share/jenkins/jenkins.war --httpPort=8888_
+```shell
+java -jar /usr/share/jenkins/jenkins.war --httpPort=8888
+```
 
 
 ## With SBT plugin ##
@@ -57,7 +61,7 @@ Picture under is ilustrative with gatling but the same way you can find also sbt
 
 ### Create freestyle Jenkins job and configure it ###
 
-_**New Item -> Freestyle project**_
+**New Item -> Freestyle project**
 
 ![freestyle.png](https://github.com/peterszatmary/learning-play-framework/blob/master/images/jenkins-and-play/freestyle-jenkins.png)
 
@@ -67,7 +71,10 @@ Next picture is just about SBT because JDK configuration is simple. In action yo
 use any combination that you need with Jenkins. On picture you can see : **clean compile and dist.**
 
 
-**-Dsbt.log.noformat=true**
+```shell
+-Dsbt.log.noformat=true
+```
+
  flag turns off the colour formatting, making test output legible in log files. 
 
 
