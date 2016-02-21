@@ -52,5 +52,5 @@ In my opinion the reactiveness was interesting also few years ago. When you star
 * how change the development ?
 * is really need for the new solution ?
 
-Today is really big need for the reactive approaches. Just take Facebook like really good example. Just one page have to deal with circa billion (1 000 000 000) users and be fast enough also on tablets also on mobiles on every single device regardless to its power. 
+Today is really big need for the reactive approaches. Just take Facebook like really good example. Just one page have to deal with circa billion (1 000 000 000) users and be fast enough also on tablets also on mobiles on every single device regardless to its power. Is logical that you need in this case do something. A few years ago really Facebook created [BigPipe](https://www.facebook.com/notes/facebook-engineering/bigpipe-pipelining-web-pages-for-high-performance/389414033919/).  
 
