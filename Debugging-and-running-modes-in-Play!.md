@@ -10,14 +10,13 @@ We need
 
 _Go to Edit > configurations_ 
 
-
-![Screenshot from 2015-09-20 11-07-38.png](https://bitbucket.org/repo/Xdga8g/images/4216347389-Screenshot%20from%202015-09-20%2011-07-38.png)
+![debugging in play!](https://github.com/peterszatmary/learning-play-framework/blob/master/images/debugging/debug-play-1.png)
 
 
 _Add new Configuration > Remote_
 
 
-![Screenshot from 2015-09-20 11-07-44.png](https://bitbucket.org/repo/Xdga8g/images/1785783598-Screenshot%20from%202015-09-20%2011-07-44.png)
+![debugging in play!](https://github.com/peterszatmary/learning-play-framework/blob/master/images/debugging/debug-play-2.png)
 
 
 Settings:
@@ -31,13 +30,16 @@ Host:localhost
 Port:9999
 
 
-![Screenshot from 2015-09-20 11-07-50.png](https://bitbucket.org/repo/Xdga8g/images/34245307-Screenshot%20from%202015-09-20%2011-07-50.png)
+![debugging in play!](https://github.com/peterszatmary/learning-play-framework/blob/master/images/debugging/debug-play-3.png)
 
 
 ## Spustenie remote debugingu v konzole: ##
 **activator -jvm-debug 9999 run**
 
 Po spustení aktivátora je potrebné spustiť remote debuging v Intelij a všetko by malo fungovať.
+
+
+
 
 ## Running modes
 
@@ -67,4 +69,3 @@ activator -jvm-debug 9999 "run 8080"
 ```shell
 activator "start -Dhttp.port=8080"
 ```
-
