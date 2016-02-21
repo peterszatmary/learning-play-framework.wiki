@@ -5,6 +5,12 @@ Play! framework is reactive. Thats why exists this post here. Play! is reactive 
 
 Reactive is just buzzword. You need add name to new things. But its the reactive approach really new ? Ehm i guess no ! For example Actor model was created in 1973 and how you can see in table 2 Actor model meets every single four points of reactive manifesto.
 
+* reactive == meets reactive manifesto
+* reactive == minimal resource (CPU, RAM, threads) consumption  
+* reactive == non blocking at least
+* reactive == do work just in case when is need for it. 
+* reactive == no waiting
+
 
 
 ## 1. Combinations of reactive approaches.
