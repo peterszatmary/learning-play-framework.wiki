@@ -166,5 +166,6 @@ public class DataService {
 
 ## ./lib/{models}.jar ##
 
-Ak bezime v development mode (./activator run) je nutne vytvoril jar so vsetkymi entitami . Pretoze play pouziva vlastny Classloader a tieto entity nevidi.
-Ak spustate aplikaciu v production mode tento krok nie je potrebny (./activator stage).
+In development mode (./activator run) is important to create jar file with every single used entities. This is because Play! use his own Classloader that doesnt "see" entities. 
+
+In production modeis this step not necessary (./activator stage).
