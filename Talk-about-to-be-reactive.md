@@ -1,7 +1,7 @@
 # Talk about to be reactive
 
 
-Play! framework is reactive. Thats why exists this post here.
+Play! framework is reactive. Thats why exists this post here. PLay is reactive because of .....
 
 
 ## Combinations of reactive approaches.
