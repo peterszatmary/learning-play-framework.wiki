@@ -1,7 +1,7 @@
 # MongoDB + [Kundera](https://github.com/impetus-opensource/Kundera) + Play #
 
-**Mongo DB** : document oriented nosql database.
-**[Kundera](https://github.com/impetus-opensource/Kundera/wiki/Getting-Started-in-5-minutes)** : "Polyglot Object Mapper" with a JPA interface. (or you can use Hibernate 5 and above)
+* **Mongo DB** : document oriented nosql database.
+* **[Kundera](https://github.com/impetus-opensource/Kundera/wiki/Getting-Started-in-5-minutes)** : "Polyglot Object Mapper" with a JPA interface. (or you can use Hibernate 5 and above)
 
 The key motivation was have standard JPA layer (Kundera) with nosql database (Mongo DB), because you will have ability to change in future Mongo DB to standard DB vendor without big changes in your Kundera/JPA layer.
 
