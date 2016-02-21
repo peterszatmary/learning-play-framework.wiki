@@ -1,7 +1,8 @@
-# How to - Execution context #
+# Execution context in Play! #
 
+["An execution context is basically another name for a thread pool"](https://www.playframework.com/documentation/2.2.x/ThreadPools)
 
-In play we can use more than one **execution contexts**. Default execution context is used by Play [see more](https://www.packtpub.com/books/content/handling-long-running-requests-play). **This context use just for non-blocking and no long computation !**
+In play we can use more than one **[execution contexts](https://www.playframework.com/documentation/2.2.x/ThreadPools)**. Default execution context is used by Play [see more](https://www.packtpub.com/books/content/handling-long-running-requests-play). **This context use just for non-blocking and no long computation !**
 
 **For blocking and long computations create and use your own execution context !**
 
