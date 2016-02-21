@@ -42,3 +42,15 @@ In table are just reactive approaches that i know.
 | **Resilient (Fault tolerant)** | OK | OK (+ backpressure) | OK | OK |
 | **Elastic (scalable)** | up to deployment | up to deployment | OK |OK |
 | **Message driven** | x | x | OK | OK |
+
+
+## Why is reactive way today interesting
+
+In my opinion the reactiveness was interesting also few years ago. When you start with "new approach" you have to think at least a little bit about 
+
+* what brings me the solution (ok now we know the pros) ?
+* how change the development ?
+* is really need for the new solution ?
+
+Today is really big need for the reactive approaches. Just take Facebook like really good example. Just one page have to deal with circa billion (1 000 000 000) users and be fast enough also on tablets also on mobiles on every single device regardless to its power. 
+
