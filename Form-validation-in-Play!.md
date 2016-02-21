@@ -1,4 +1,4 @@
-# How to - Form validation #
+# Form validation in Play! #
 
 You can use :
 
