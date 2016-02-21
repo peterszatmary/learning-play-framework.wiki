@@ -1,6 +1,5 @@
 # Deploy using Heroku Git
 
-Written with my friend and colleague Patrick.
 
 * Go to [Heroku page](https://dashboard.heroku.com/apps) and create your project free (for free you have 1 Dyno available)
 * Install the Heroku Toolbelt https://toolbelt.heroku.com/
