@@ -12,6 +12,7 @@ Reactive is just buzzword. You need add name to new things. But its the reactive
 * non blocking at least
 * do work just in case when is need for it. 
 * threads are no waiting
+* you can find more approaches that help be more reactive ([Histrix](https://github.com/Netflix/Hystrix) ...)
 
 
 
@@ -36,4 +37,3 @@ Which reactive approaches can we combina with which other ones ?
 | **Resilient (Fault tolerant)** | OK | OK (+ backpressure) | OK | OK |
 | **Elastic (scalable)** | up to deployment | up to deployment | OK |OK |
 | **Message driven** | x | x | OK | OK |
-
