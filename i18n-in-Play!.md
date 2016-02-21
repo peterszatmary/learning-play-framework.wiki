@@ -4,6 +4,8 @@
 
 How you can achieve i18n with Play ? Keep reading :)
 
+In Play! project create files named  messages.<xxx>. <xxx> is information about language code [(ISO 639-2 language code)](https://www.loc.gov/standards/iso639-2/php/code_list.php) and optionally country code [(ISO 3166-1 alpha-2 country code)](http://data.okfn.org/data/core/country-list). Messages file store please in **conf/ **directory.
+
 
 ```scala
 
