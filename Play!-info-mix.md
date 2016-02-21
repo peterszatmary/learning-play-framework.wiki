@@ -14,6 +14,6 @@ Warning: node.js detection failed, sbt will use the Rhino based Trireme JavaScri
 
 ... you need to install Nodejs (for example on Debians apt-get install nodejs). Reason is [performance](https://devcenter.heroku.com/articles/using-node-js-to-perform-javascript-optimization-for-play-and-scala-applications)  when play run javascript it can be much faster with Nodejs.
 
-* [ebean](http://www.avaje.org/) deprecated, JPA instead.
+* [ebean](http://www.avaje.org/) deprecated, use JPA instead.
 reasons  : [1](https://github.com/playframework/playframework/issues/1518?source=c) , [2](http://stackoverflow.com/questions/20836923/difference-between-jpa-and-ebean-play-framework)
 
