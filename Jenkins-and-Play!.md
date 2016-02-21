@@ -71,7 +71,7 @@ use any combination that you need with Jenkins. On picture you can see : **clean
  flag turns off the colour formatting, making test output legible in log files. 
 
 
-![sbtii.png](https://github.com/peterszatmary/learning-play-framework/blob/master/images/jenkins-and-play/result-play-jenkins.png)
+![sbtii.png](https://github.com/peterszatmary/learning-play-framework/blob/master/images/jenkins-and-play/sbt-jenkins-2.png)
 
 
 
@@ -79,6 +79,5 @@ use any combination that you need with Jenkins. On picture you can see : **clean
 
 
 ![resultplayjenkins.png](https://bitbucket.org/repo/Xdga8g/images/747823203-resultplayjenkins.png)
-
 
 
