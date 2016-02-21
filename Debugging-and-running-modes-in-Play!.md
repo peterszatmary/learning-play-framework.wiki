@@ -19,27 +19,16 @@ _Add new Configuration > Remote_
 ![debugging in play!](https://github.com/peterszatmary/learning-play-framework/blob/master/images/debugging/debug-play-2.png)
 
 
-Settings:
-
-Transport:Socket 
-
-Debugger mode: Attach
-
-Host:localhost
-
-Port:9999
-
-
 ![debugging in play!](https://github.com/peterszatmary/learning-play-framework/blob/master/images/debugging/debug-play-3.png)
 
 
-## Spustenie remote debugingu v konzole: ##
-**activator -jvm-debug 9999 run**
+## Remote debugging in console: ##
 
-Po spustení aktivátora je potrebné spustiť remote debuging v Intelij a všetko by malo fungovať.
+```shell
+activator -jvm-debug 9999 run
+```
 
-
-
+After running the activator is important to run remote debugging  Intelijj.
 
 ## Running modes
 
