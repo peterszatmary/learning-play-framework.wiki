@@ -1,7 +1,11 @@
 # Talk about to be reactive
 
 
-Play! framework is reactive. Thats why exists this post here. Play! is reactive because of Akka under hood. It uses Netty like web server but in future version Nettys place take the Akka-HTTP.
+Play! framework is reactive. Thats why exists this post here. Play! is reactive because of [Akka](http://akka.io/) under hood. It uses [Netty](http://netty.io/) like web server but in future version Nettys place take the [Akka-HTTP](http://doc.akka.io/docs/akka-stream-and-http-experimental/2.0.3/java.html).
+
+
+....
+
 
 Reactive is just buzzword. You need add name to new things. But its the reactive approach really new ? Ehm i guess no ! For example Actor model was created in 1973 and how you can see in table 2 Actor model meets every single four points of reactive manifesto.
 
