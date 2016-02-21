@@ -30,7 +30,7 @@ libraryDependencies ++= Seq(
   "org.mockito" % "mockito-core" % "1.9.5" % "test"
 ```
 
-* editovat subor **application.conf**
+## application.conf
 
 
 ```scala
@@ -47,7 +47,7 @@ logger.org.springframework=TRACE
 ```
 
 
-* editovat subor **persistence.xml**
+## persistence.xml
 
 ```xml
   <persistence-unit name="defaultPersistenceUnit" transaction-type="RESOURCE_LOCAL">
