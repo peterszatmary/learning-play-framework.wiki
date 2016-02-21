@@ -2,19 +2,19 @@
 
 
 You can test in Play! almost everything. Your views, controllers, routes, integration, acceptance tests ...
+In this post we go through just few testing possibilities.
  
 
-* View Test
-* Controller test by running action
-* Junit test
+* View testing
+* Controller testing by running action
+* Junit testing
+* Routing testing
+* Integration testing
+* Selenium testing
+* [Specs2](https://www.playframework.com/documentation/2.4.x/ScalaTestingWithSpecs2) (acceptance testing)
 
-* routing test
-* Integration Test
-* Selenium Test
-* [Specs2](https://www.playframework.com/documentation/2.4.x/ScalaTestingWithSpecs2) (acceptance tests)
 
-
-## View Test: IndexViewTest.java ## 
+## View Test: IndexViewTest.java
 
 Because your view is just function you can call it and read the reasponse like string for example.
 
@@ -87,7 +87,7 @@ public class PlayTestCredencials {
 ```
 
 
-## Test by running action (controller action) ## : controllers/IndexTest.java
+## Test by running action (controller action) : controllers/IndexTest.java
 
 
 ```java
@@ -122,7 +122,7 @@ public class IndexTest extends PlayTestCredencials {
 ```
 
 
-## Junit Test ##
+## Junit Test
 
 Classic unit testing like you know it
 
