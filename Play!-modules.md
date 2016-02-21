@@ -4,7 +4,7 @@ You can extend your Play! with [modules](https://www.playframework.com/documenta
 
 You can also [create your own Play!](https://dzone.com/articles/writing-modules-play-2-get) [module](http://www.objectify.be/wordpress/?p=363).
 
-In Play you can split your app to more modules. Also Play! itself is module aware (core, jdbc, jpa, json, cache, ...).
+In Play you can split your app to more modules. Also Play! itself is modular (core, jdbc, jpa, json, cache, ...).
 
 
 ## Examples
