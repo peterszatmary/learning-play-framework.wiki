@@ -56,5 +56,5 @@ activator -jvm-debug 9999 "run 8080"
 
 
 ```shell
-activator "start -Dhttp.port=8080"
+activator "stage -Dhttp.port=8080"
 ```
