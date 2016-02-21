@@ -8,8 +8,7 @@ The key motivation was have standard JPA layer (Kundera) with nosql database (Mo
 
 ## Subor conf/META-INF/persistence.xml. ##
 
-```
-#!xml
+```xml
 
 
 <persistence xmlns="http://java.sun.com/xml/ns/persistence"
@@ -36,8 +35,7 @@ The key motivation was have standard JPA layer (Kundera) with nosql database (Mo
 ## Subor build.sbt ##
 
 
-```
-#!scala
+```scala
 
 
 // adding new repositories
@@ -57,8 +55,7 @@ libraryDependencies ++= Seq(
 ## Entita User ##
 
 
-```
-#!java
+```java
 
 package models;
  
@@ -102,8 +99,7 @@ public class User {
 ## Metoda do controllera ##
 
 
-```
-#!java
+```java
 
 public class Application extends Controller {
  
@@ -131,8 +127,7 @@ public class Application extends Controller {
 ## Layer navyse ##
 
 
-```
-#!java
+```java
 
 
 package core.services;
