@@ -13,6 +13,7 @@ Reactive is just buzzword. You need add name to new things. But its the reactive
 * do work just in case when is need for it. 
 * threads are no waiting
 * you can find more approaches that help be more reactive ([Histrix](https://github.com/Netflix/Hystrix) ...)
+* push strategy, no pull strategy !!
 
 
 
