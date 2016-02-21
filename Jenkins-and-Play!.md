@@ -15,7 +15,7 @@ This post will cover first possibility with SBT plugin.
 
 On my computer (Linux) : 
 
-_ **sudo apt-get install jenkins**_
+_sudo apt-get install jenkins_
 
 * **Jenkins : run it.**
 
@@ -23,7 +23,7 @@ Jenkins is just war package so you can run it with java command. You just need t
 
 On my computer (Linux) : 
 
-_ **java -jar /usr/share/jenkins/jenkins.war --httpPort=8888**_
+_java -jar /usr/share/jenkins/jenkins.war --httpPort=8888_
 
 
 ## With SBT plugin ##
