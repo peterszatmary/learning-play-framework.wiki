@@ -12,5 +12,5 @@
 Warning: node.js detection failed, sbt will use the Rhino based Trireme JavaScript engine instead to run JavaScript assets compilation, which in some cases may be orders of magnitude slower than using node.js.
 ```
 
-... you need to install Nodejs (for example on Debians apt-get install nodejs). Reason https://devcenter.heroku.com/articles/using-node-js-to-perform-javascript-optimization-for-play-and-scala-applications when play run javacsript it can be much faster with Nodejs.
+... you need to install Nodejs (for example on Debians apt-get install nodejs). Reason is [performance](https://devcenter.heroku.com/articles/using-node-js-to-perform-javascript-optimization-for-play-and-scala-applications)  when play run javascript it can be much faster with Nodejs.
 
