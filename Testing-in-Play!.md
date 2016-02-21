@@ -147,5 +147,14 @@ I didnt use it. Link for [Specs2](https://www.playframework.com/documentation/2.
 
 ## Running from console
 
-- ** running all tests :** ./activator (test)
-- ** running 1-N tests :** ./activator (test-only {name-of-test,...})
+### running all tests
+
+```shell
+./activator (test)
+```
+
+### running 1-N tests
+
+```shell
+./activator (test-only {name-of-test,...})
+```
