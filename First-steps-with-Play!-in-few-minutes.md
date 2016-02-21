@@ -1,4 +1,4 @@
-# First steps with Play!
+# First steps with Play! in few minutes
 
 
 * set up IDE (in this case Intelijj Idea)
