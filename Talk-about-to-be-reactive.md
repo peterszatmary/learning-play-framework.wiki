@@ -19,7 +19,7 @@ Reactive is just buzzword. You need add name to new things. But is the reactive 
 
 
 
-## 1. Combinations of reactive approaches.
+## Combinations of reactive approaches.
 
 Which reactive approaches can we combina with which other ones ? In table are just reactive approaches that i know.
 
@@ -33,7 +33,7 @@ Which reactive approaches can we combina with which other ones ? In table are ju
 
 Reactive streams have stronger concept and Reactive extension have better API. In future these two join to one. 
 
-## 2. Reactive manifesto and  reactive approaches
+## Reactive manifesto and  reactive approaches
 
 [Reactive manifesto](http://www.reactivemanifesto.org/) defines what does it mean be reactive. How this manifesto meets reactive approaches ?
 
