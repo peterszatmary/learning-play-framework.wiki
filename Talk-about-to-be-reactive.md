@@ -21,7 +21,7 @@ Reactive is just buzzword. You need add name to new things. But is the reactive 
 
 ## 1. Combinations of reactive approaches.
 
-Which reactive approaches can we combina with which other ones ?
+Which reactive approaches can we combina with which other ones ? In table are just reactive approaches that i know.
 
 | | Reactive Extensions | Reactive Streams | Vert.X (Verticles) | Actor model |
 | --- | --- | --- | --- | --- |
@@ -33,6 +33,8 @@ Which reactive approaches can we combina with which other ones ?
 ## 2. Reactive manifesto and  reactive approaches
 
 [Reactive manifesto](http://www.reactivemanifesto.org/) defines what does it mean be reactive. How this manifesto meets reactive approaches ?
+
+In table are just reactive approaches that i know.
 
 | | Reactive Extensions | Reactive Streams | Vert.X (Verticles) | Actor model |
 | --- | --- | --- | --- | --- |
