@@ -30,6 +30,9 @@ Which reactive approaches can we combina with which other ones ? In table are ju
 | **Vert.X (Verticles)** | OK | OK | x | possible with adaptor between them |
 | **Actor model** | OK | OK | possible with adaptor between them | x |
 
+
+Reactive streams have stronger concept and Reactive extension have better API. In future these two join to one. 
+
 ## 2. Reactive manifesto and  reactive approaches
 
 [Reactive manifesto](http://www.reactivemanifesto.org/) defines what does it mean be reactive. How this manifesto meets reactive approaches ?
