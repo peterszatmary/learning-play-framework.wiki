@@ -1,24 +1,21 @@
-Spring + JPA with Play!
+# Spring + JPA with Play!
 
+## application.conf
 
-* **jndiName** application.conf=>db.default.jndiName="someJndiName" sa musi rovnat 
+```java
+db.default.jndiName="someJndiName"
+jpa.default="someJpaName"
+```
 
-persistence.xml => 
-
+## persistence.xml
 
 ```xml
 <non-jta-data-source>someJndiName</non-jta-data-source>
-```
-
-* **jpaName** application.conf=>jpa.default="someJpaName" sa musi rovnat
-
-persistence.xml => 
-
-```xml
 <persistence-unit name="someJpaName" transaction-type="RESOURCE_LOCAL">
 ```
 
-* editovat subor **build.sbt**
+
+## build.sbt
 
 ```scala
 libraryDependencies ++= Seq(
@@ -57,7 +54,7 @@ logger.org.springframework=TRACE
     <provider>org.hibernate.ejb.HibernatePersistence</provider>
     <non-jta-data-source>DefaultDS</non-jta-data-source>
     <properties>
-      <!-- tu je dialect pre MYSQL databazu-->
+      <!-- dialect for a MYSQL database -->
       <property name="hibernate.dialect" value="org.hibernate.dialect.MySQL5Dialect"/>
       <property name="hibernate.hbm2ddl.auto" value="update"/>
       <property name="hibernate.show_sql" value="true"/>
