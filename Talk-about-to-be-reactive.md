@@ -1,10 +1,13 @@
 # Talk about to be reactive
 
 
-Play! framework is reactive. Thats why exists this post here. PLay is reactive because of .....
+Play! framework is reactive. Thats why exists this post here. Play! is reactive because of Akka under hood. It uses Netty like web server but in future version Nettys place take the Akka-HTTP.
+
+Reactive is just buzzword. You need add name to new things. But its the reactive approach really new ? Ehm i guess no ! For example Actor model was created in 1973 and how you can see in table 2 Actor model meets every single four points of reactive manifesto.
 
 
-## Combinations of reactive approaches.
+
+## 1. Combinations of reactive approaches.
 
 Which reactive approaches can we combina with which other ones ?
 
@@ -15,7 +18,7 @@ Which reactive approaches can we combina with which other ones ?
 | **Vert.X (Verticles)** | OK | OK | x | possible with adaptor between them |
 | **Actor model** | OK | OK | possible with adaptor between them | x |
 
-## Reactive manifesto and  reactive approaches
+## 2. Reactive manifesto and  reactive approaches
 
 [Reactive manifesto](http://www.reactivemanifesto.org/) defines what does it mean be reactive. How this manifesto meets reactive approaches ?
 
