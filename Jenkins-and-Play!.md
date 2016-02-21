@@ -45,9 +45,9 @@ Picture under is ilustrative with gatling but the same way you can find also sbt
 
 ### Configure Jenkins ###
 
-**Manage Jenkins -> Configure System**
+_Manage Jenkins -> Configure System_
 
-**Manage Jenkins -> Manage Plugins -> Available**
+_Manage Jenkins -> Manage Plugins -> Available_
 
 * jdk 8 (you must install it also in your computer)
 * sbt (you must install it also in your computer : if your play development works you have it already. Just try to find it.)
@@ -61,7 +61,7 @@ Picture under is ilustrative with gatling but the same way you can find also sbt
 
 ### Create freestyle Jenkins job and configure it ###
 
-**New Item -> Freestyle project**
+_New Item -> Freestyle project_
 
 ![freestyle.png](https://github.com/peterszatmary/learning-play-framework/blob/master/images/jenkins-and-play/freestyle-jenkins.png)
 
