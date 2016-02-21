@@ -1,5 +1,10 @@
 # i18n in Play!
 
+[i18n](https://en.wikipedia.org/wiki/Internationalization_and_localization) stands for Internationalization and localization.
+
+How you can achieve i18n with Play ? Keep reading :)
+
+
 ```scala
 
 play.i18n.langs = [ "sk","en" ]
