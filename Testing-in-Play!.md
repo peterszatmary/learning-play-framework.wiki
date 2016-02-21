@@ -143,3 +143,9 @@ public class FakeTest {
 ## Acceptance tests with Specs2 ##
 
 I didnt use it. Link for [Specs2](https://www.playframework.com/documentation/2.4.x/ScalaTestingWithSpecs2).
+
+
+## Running from console
+
+- ** running all tests :** ./activator (test)
+- ** running 1-N tests :** ./activator (test-only {name-of-test,...})
