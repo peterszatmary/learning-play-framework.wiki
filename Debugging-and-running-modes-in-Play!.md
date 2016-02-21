@@ -1,4 +1,4 @@
-# Debugging in Play!
+# Debugging and running modes in Play!
 
 We need 
 
@@ -39,26 +39,32 @@ Port:9999
 
 Po spustení aktivátora je potrebné spustiť remote debuging v Intelij a všetko by malo fungovať.
 
-# Running modes #
+## Running modes
 
-Play 2.x - Dev Mode
+### Play 2.x - Dev Mode (browser-reload mode)
 
-For browser-reload mode:
+```shell
+activator "run 8080"
+```
 
-**activator "run 8080"**
+### For continuous-reload mode
 
-For continuous-reload mode:
+```shell
+activator "~run 8080"
+```
 
-**activator "~run 8080"**
-
-Play 2.x - Debug Mode
+### Debug Mode
 
 To run in debug mode with the http listener on port 8080, run:
-**
-activator -jvm-debug 9999 "run 8080"**
 
-Play 2.x - Prod Mode
+```shell
+activator -jvm-debug 9999 "run 8080"
+```
 
-Start in Prod mode:
-**
-activator "start -Dhttp.port=8080"**
+### Prod Mode
+
+
+```shell
+activator "start -Dhttp.port=8080"
+```
+
