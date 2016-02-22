@@ -66,6 +66,6 @@ Latency over time is smaller. See the [latency over time app](http://www.eecs.be
 
 But you can also use it when you need accelerate for example application that just very often read and write data to your slow HDD.
 
-Why latency matter when we are talking about reactive approach ? See the section (Be reactive in other words means) for key words : **non blocking** or **not waiting**. That means that with reactive approach your next line of code (operation) is not waiting for previous operation results == **less overhead**, **smaller latency**.
+Why latency matter when we are talking about reactive approach ? See the section (Be reactive in other words means) for key words : **non blocking** or **not waiting**. That means that with reactive approach your next line of code (operation) is not waiting for previous operation results == **less overhead**, **smaller latency, faster application**.
 
 
