@@ -15,6 +15,7 @@
 ##  Other links
 
 * [What is reactive programming](https://medium.com/reactive-programming/what-is-reactive-programming-bc9fa7f4a7fc)
+* [Introduction to reactive programming](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
 * [Quick start with reactive programming](https://d396qusza40orc.cloudfront.net/reactive/lecture_slides/week8-0.pdf)
 * [rxjava-jdbc](https://github.com/davidmoten/rxjava-jdbc)
 * [Performance of frameworks](https://www.techempower.com/benchmarks/)
