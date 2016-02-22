@@ -59,4 +59,8 @@ Actually [Akka-HTTP](http://doc.akka.io/docs/akka-stream-and-http-experimental/1
 
 * **Session scope** for session uses Play! cokkies. That means that you have max. 4Kb memmory for session and your data are stored to client side in ecrypted form. Everything is Key, Value pair (Strings).
 
+* [SBT and Nexus](https://books.sonatype.com/nexus-book/reference/sbt.html)
+
+* [Creating standalone version of Play! app](https://www.playframework.com/documentation/2.1.x/ProductionDist)
+
 * **Play! alternatives** [Spray](http://spray.io/introduction/), [Xitrum](https://github.com/xitrum-framework/xitrum) 
