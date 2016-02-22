@@ -60,8 +60,12 @@ Today is really big need for the reactive approaches. Just take Facebook like re
 If you have small or standard application with standard size of data, not much users you probably dont need to use reactive approach.
 
 
-### Latencies over time
+### Few use cases
 
-Latencies over time are smaller. See the [latency over time](http://www.eecs.berkeley.edu/~rcs/research/interactive_latency.html). Huge difference between internet packet latency and other latency tells us that reactive approach is best suited for [web applications](http://www.internetlivestats.com/). Reactive approach can wipe off these differences. But also you can use it when you need accelerate for example application that just very often read and write data to your slow HDD.
+Latency over time is smaller. See the [latency over time app](http://www.eecs.berkeley.edu/~rcs/research/interactive_latency.html). Huge difference between internet packet latency and other latency tells us that reactive approach may be the best for [acceleration existing web applications](http://www.internetlivestats.com/). Reactive approach can wipe off these differences. 
+
+But you can also use it when you need accelerate for example application that just very often read and write data to your slow HDD.
+
+Why latency matter when we are talking about reactive approach ? See the section (Be reactive in other words means) for key words : non blocking or not waiting. That means that your your next piece off code (operation) is not waiting for previous operation results.
 
 
