@@ -21,8 +21,8 @@
 ## How to deploy 
 
 - be sure that your app dont use port 9000
-- run ./activator stage
+- run ```./activator stage```
 - target/universal/stage/bin/{name-of-your-app} script (also bat is here) -Dhttp.port=XXXX
-- chmod 777 this run script
+- ```chmod 777``` this run script
 - delete RUNNING_PID if exist. Application checks it and than tell you if is running or not.
 - stage and dist dont work on Windows ( Not tested by me !! )
