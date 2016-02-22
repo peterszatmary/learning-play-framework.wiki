@@ -41,3 +41,5 @@ reasons  : [1](https://github.com/playframework/playframework/issues/1518?source
 Actually [Akka-HTTP](http://doc.akka.io/docs/akka-stream-and-http-experimental/1.0-M2/scala/http/) is written for typesafe by [Spray creators](https://www.typesafe.com/blog/typesafe-gets-sprayed). (Spray creators creates Akka-HTTP. 
 
 * [Reactive streams] (https://www.playframework.com/documentation/2.4.x/ReactiveStreamsIntegration) in Play! are highly experimental. There is no Java API for now ! (v 2.4)
+
+* Future of Play! is Akka-HTTP with reactive streams.
