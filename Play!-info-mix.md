@@ -36,3 +36,6 @@ Warning: node.js detection failed, sbt will use the Rhino based Trireme JavaScri
 * [ebean](http://www.avaje.org/) deprecated, use JPA instead.
 reasons  : [1](https://github.com/playframework/playframework/issues/1518?source=c) , [2](http://stackoverflow.com/questions/20836923/difference-between-jpa-and-ebean-play-framework)
 
+* we didnt use akka-HTTP because [see](https://www.playframework.com/documentation/2.4.x/AkkaHttpServer).
+Actually [Akka-HTTP](http://doc.akka.io/docs/akka-stream-and-http-experimental/1.0-M2/scala/http/) is written for typesafe by [Spray creators](https://www.typesafe.com/blog/typesafe-gets-sprayed). (Spray creators creates [Akka-HTTP](https://www.youtube.com/watch?v=y_slPbktLr0). 
+
