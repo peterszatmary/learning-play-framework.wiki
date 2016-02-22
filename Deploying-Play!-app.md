@@ -11,7 +11,7 @@
 - ``` ./activator stage``` (creates all jars and start script)
 - ``` ./activator dist``` (creates also zip file with all in it)
 - after stage command you have also docs : target/universal/stage/share
-- **environments : ** with include "something" in conf/application.conf. Conf file can have multiple same key value pairs. The next one overrides the last one.
+- **Environments support** with ```include "something"``` in file **conf/application.conf** you can add to Play! app environment variables. Conf file can have multiple same key value pairs. The next one overrides the last one.
 - ** packaging: ** use sbt plugin *sbt-native-packager* creates native packages for OS X, Windows, Linux ... 
 - [Deployment story 1](http://betacs.pro/blog/2013/08/03/deploying-play-apps/)
 - [Deploy to Cloud (Heroku)](https://github.com/peterszatmary/learning-play-framework/wiki/Deploy-Play!-application-to-Cloud-(Heroku))
