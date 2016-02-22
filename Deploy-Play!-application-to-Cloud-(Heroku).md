@@ -1,4 +1,4 @@
-# Deploy using Heroku Git
+# Deploy Play! application to Cloud (Heroku)
 
 
 * Go to [Heroku page](https://dashboard.heroku.com/apps) and create your project free (for free you have 1 Dyno available)
