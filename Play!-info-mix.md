@@ -52,4 +52,6 @@ Actually [Akka-HTTP](http://doc.akka.io/docs/akka-stream-and-http-experimental/1
 
 * [Play! hooks](https://www.playframework.com/documentation/2.4.x/SBTCookbook)
 
+* By default is Play! intended work with short requests. If you have not, long request block the Akka component of Play! app. (Akka thread pool is saturating). It can be solved by [execution contexts](https://github.com/peterszatmary/learning-play-framework/wiki/Execution-context-in-Play!).
+
 * **Play! alternatives** [Spray](http://spray.io/introduction/), [Xitrum](https://github.com/xitrum-framework/xitrum) 
