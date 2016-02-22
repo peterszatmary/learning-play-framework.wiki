@@ -43,3 +43,5 @@ Actually [Akka-HTTP](http://doc.akka.io/docs/akka-stream-and-http-experimental/1
 * [Reactive streams] (https://www.playframework.com/documentation/2.4.x/ReactiveStreamsIntegration) in Play! are highly experimental. There is no Java API for now ! (v 2.4)
 
 * Future of Play! is Akka-HTTP with reactive streams.
+
+* Non blocking in Play! is [The Play WS API](https://www.playframework.com/documentation/2.4.x/JavaWS), [Sending/receiving messages to/from Akka actors](https://www.playframework.com/documentation/2.4.x/JavaAkka)
