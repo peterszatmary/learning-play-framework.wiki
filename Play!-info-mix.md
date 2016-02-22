@@ -10,6 +10,7 @@
 * [Gilt and microservices with scala and play](http://readwrite.com/2014/05/08/gilt-eric-bowman-interview-scala-rails-jvm-reactive-platform)
 * [Play framework and LinkeidIn](https://www.youtube.com/watch?v=4b1XLka0UIw)
 * [Play with linkedin](https://engineering.linkedin.com/play/play-framework-linkedin)
+* [How is Akka used in Play!] (http://stackoverflow.com/questions/22718905/how-is-akka-used-in-play)
 
 ##  Other links
 
