@@ -8,8 +8,8 @@
 - proxies : HAProxy, [Nginx](http://wiki.nginx.org/Main) (look very good, event drivent no thread driven, also used by linkedin), Apache.
 - **Nginx** : is a free, opensource high performance HTTP server and reverse proxy and IMPA/POP3 proxy server. Was written to address C10k problem. Can does load balancing when you have multiple instances. Multiple instances are needed when you want offer near to 100 uptime.
 - Play needs proxy because on Unix machines 80 is priviledged port and play cant bind to it.
-- ```shell ./activator stage``` (creates all jars and start script)
-- ```shell ./activator dist``` (creates also zip file with all in it)
+- ``` ./activator stage``` (creates all jars and start script)
+- ``` ./activator dist``` (creates also zip file with all in it)
 - after stage command you have also docs : target/universal/stage/share
 - **environments : ** with include "something" in conf/application.conf. Conf file can have multiple same key value pairs. The next one overrides the last one.
 - ** packaging: ** use sbt plugin *sbt-native-packager* creates native packages for OS X, Windows, Linux ... 
