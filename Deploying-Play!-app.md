@@ -1,10 +1,10 @@
 # Deploying Play! app
 
-** Deployment **
+## Deployment
 
-- Play! is full stack framework so play dont need any application server or servlet container.
+- Play! is full stack framework so Play! dont need any application server or servlet container.
 - Play! supports SSL since 2.1. Recommended in production: let your proxy handle it not play.
-- if you want deploy to application server : [play-war-plugin](https://github.com/play2war/play2-war-plugin) -> layer between servlet API and application. creates war of course.
+- if you want to deploy your application to standard application server : you can use plugins. For example maven  [play-war-plugin](https://github.com/play2war/play2-war-plugin) -> create layer between Servlet API and application. Output war of course.
 - proxies : HAProxy, [Nginx](http://wiki.nginx.org/Main) (look very good, event drivent no thread driven, also ised by linkedin), Apache.
 - **Nginx** : is a free, opensource high performance HTTP server and reverse proxy and IMPA/POP3 proxy server. Was written to adres C10k problem. Can does load balancing when you have multiple instances. Multiple instances are needed when you want offer near to 100 uptime.
 - Play needs proxy because on Unix machines 80 is priviledged port and play cant bind to it.
@@ -17,12 +17,11 @@
 
 
 
-** How to deploy **
+## How to deploy 
 
 - be sure that your app dont use port 9000
 - run ./activator stage
 - target/universal/stage/bin/{name-of-your-app} script (also bat is here) -Dhttp.port=XXXX
 - chmod 777 this run script
-- delete RUNNING_PID if exist. app checks it and than tell you if app is running.
-- ** our app has 67 MB (to much !!!)** is here lib dir. i can imagine that this libs can be present on server hust once. I dont have time to check it.
-- stage and dist dont work on WIndows ??
+- delete RUNNING_PID if exist. Application checks it and than tell you if is running or not.
+- stage and dist dont work on Windows ( Not tested by me !! )
