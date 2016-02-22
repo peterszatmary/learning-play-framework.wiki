@@ -5,7 +5,7 @@
 * [Node.js vs Play](https://www.youtube.com/watch?v=b6yLwvNSDck)
 * [rxjava-jdbc](https://github.com/davidmoten/rxjava-jdbc)
 * [threaded vs. evented](http://mmcgrana.github.io/2010/07/threaded-vs-evented-servers.html)
-* [Why events are bad idea (https://www.usenix.org/legacy/events/hotos03/tech/full_papers/vonbehren/vonbehren_html/index.html)
+* [Why events are bad idea] (https://www.usenix.org/legacy/events/hotos03/tech/full_papers/vonbehren/vonbehren_html/index.html)
 * [BigPipe using Play, RxJava, and Hystrix](http://www.typesafe.com/activator/template/play-bigpipe-with-rxjava-hystrix)
 * [Nice presentation about reactive programming](https://d396qusza40orc.cloudfront.net/reactive/lecture_slides/week8-0.pdf)
 * [What is reactive programming](https://medium.com/reactive-programming/what-is-reactive-programming-bc9fa7f4a7fc)
