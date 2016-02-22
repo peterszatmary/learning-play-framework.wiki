@@ -62,7 +62,7 @@ If you have small or standard application with standard size of data, not much u
 
 ### Few use cases
 
-Latency over time is smaller. See the [latency over time app](http://www.eecs.berkeley.edu/~rcs/research/interactive_latency.html). Huge difference between internet packet latency and other latency tells us that reactive approach may be the best for [acceleration existing web applications](http://www.internetlivestats.com/). Reactive approach can wipe off these differences. 
+Latency over time is smaller. See the [latency over time app](http://www.eecs.berkeley.edu/~rcs/research/interactive_latency.html). Huge difference between internet packet latency and other latency tells us that reactive approach may be the best for [accelerating existing web applications](http://www.internetlivestats.com/). Reactive approach can wipe off these differences. 
 
 But you can also use it when you need accelerate for example application that just very often read and write data to your slow HDD.
 
