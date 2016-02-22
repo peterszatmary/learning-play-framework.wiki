@@ -8,7 +8,7 @@
 * [Ybrikmans Blog](http://www.ybrikman.com/writing/2014/03/10/the-ultimate-guide-to-getting-started/)
 * [Play under hood](https://www.packtpub.com/books/content/handling-long-running-requests-play)
 * [Gilt and microservices with scala and play](http://readwrite.com/2014/05/08/gilt-eric-bowman-interview-scala-rails-jvm-reactive-platform)
-* [Play framework Play LinkeidIn](https://www.youtube.com/watch?v=4b1XLka0UIw)
+* [Play framework and LinkeidIn](https://www.youtube.com/watch?v=4b1XLka0UIw)
 * [Play with linkedin](https://engineering.linkedin.com/play/play-framework-linkedin)
 
 ##  Other links
