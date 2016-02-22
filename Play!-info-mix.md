@@ -45,3 +45,7 @@ Actually [Akka-HTTP](http://doc.akka.io/docs/akka-stream-and-http-experimental/1
 * Future of Play! is Akka-HTTP with reactive streams.
 
 * Non blocking in Play! is [The Play WS API](https://www.playframework.com/documentation/2.4.x/JavaWS), [Sending/receiving messages to/from Akka actors](https://www.playframework.com/documentation/2.4.x/JavaAkka)
+
+* Play project structure has changed few times with new versions
+
+* **Twirl** Play! use for view rendering [Twirl](https://github.com/playframework/twirl) templating. Is default but you can use others. Is non component based but you have helpers with dynamic html elements in it. Is compiled == type checking, your IDE can helps you like with java code. (type checking). Your views are just scala functions so you can call it. Type checking on compile time.
