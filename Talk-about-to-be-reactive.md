@@ -3,9 +3,9 @@
 
 Play! framework is reactive. Thats why exists this post here. Play! is reactive because of [Akka](http://akka.io/) under hood. It uses [Netty](http://netty.io/) like web server but in future version Nettys place take the [Akka-HTTP](http://doc.akka.io/docs/akka-stream-and-http-experimental/2.0.3/java.html).
 
-Akka-HTTP will offer at least more sophisticated backpressure solution. That means slowing down or fastering the communication between client and server in time when is really need for it. If you need more information, I recommend you [Akka-HTTP great presentation](https://www.youtube.com/watch?v=y_slPbktLr0). 
+Akka-HTTP will offer at least more sophisticated backpressure solution. That means slowing down or accelerating the communication between client and server in time when is really need for it. If you need more information, I recommend you [Akka-HTTP great presentation](https://www.youtube.com/watch?v=y_slPbktLr0). 
 
-Reactive is just buzzword. You need add name to new things. But is the reactive approach really new ? Ehm i guess no ! For example Actor model was created in 1973 and how you can see in table 2 Actor model meets every single four points of reactive manifesto.
+Word "reactive" is just buzzword. You need add name to new things. But is the reactive approach really new ? Ehm i guess no ! For example Actor model was created in 1973 and how you can see in table 2 Actor model meets every single four points of reactive manifesto.
 
 ## Be reactive in other words means (more vague , user friendly words)
 
