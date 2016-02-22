@@ -2,7 +2,7 @@
 
 ## Deployment
 
-- Play! is full stack framework so Play! dont need any application server or servlet container.
+- Play! is full stack framework so dont need any application server or servlet container.
 - Play! supports SSL since 2.1. Recommended in production: let your proxy handle it not play.
 - if you want to deploy your application to standard application server : you can use plugins. For example maven  [play-war-plugin](https://github.com/play2war/play2-war-plugin) -> create layer between Servlet API and application. Output war of course.
 - proxies : HAProxy, [Nginx](http://wiki.nginx.org/Main) (look very good, event drivent no thread driven, also ised by linkedin), Apache.
