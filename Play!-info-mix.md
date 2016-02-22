@@ -2,6 +2,22 @@
 
 ## Links
 
+* [Node.js vs Play](https://www.youtube.com/watch?v=b6yLwvNSDck)
+* [rxjava-jdbc](https://github.com/davidmoten/rxjava-jdbc)
+* [threaded vs. evented](http://mmcgrana.github.io/2010/07/threaded-vs-evented-servers.html)
+* [Why events are bad idea](https://www.usenix.org/legacy/events/hotos03/tech/full_papers/vonbehren/vonbehren_html/index.html)
+* [BigPipe using Play, RxJava, and Hystrix](http://www.typesafe.com/activator/template/play-bigpipe-with-rxjava-hystrix)
+* [Nice presentation about reactive programming](https://d396qusza40orc.cloudfront.net/reactive/lecture_slides/week8-0.pdf)
+
+* [What is reactive programming](https://medium.com/reactive-programming/what-is-reactive-programming-bc9fa7f4a7fc)
+* [Concurrent Programming for Scalable Web Architectures](http://berb.github.io/diploma-thesis/original/index.html) 
+* [Many play usefull activators](https://www.typesafe.com/activator/templates) 
+* [Ybrikmans Blog](http://www.ybrikman.com/writing/2014/03/10/the-ultimate-guide-to-getting-started/)
+* [Performance of frameworks](https://www.techempower.com/benchmarks/)
+* [Play under hood](https://www.packtpub.com/books/content/handling-long-running-requests-play)
+* [Gilt and microservices with scala and play](http://readwrite.com/2014/05/08/gilt-eric-bowman-interview-scala-rails-jvm-reactive-platform)
+* [Play framework Play LinkeidIn](https://www.youtube.com/watch?v=4b1XLka0UIw)
+* [Play with linkedin](https://engineering.linkedin.com/play/play-framework-linkedin)
 ## Some notes
 
 * Deadbolt2 problems described with using JPA [https://github.com/schaloner/deadbolt-2-java/blob/master/QuickStart.md](https://github.com/schaloner/deadbolt-2-java/blob/master/QuickStart.md)
