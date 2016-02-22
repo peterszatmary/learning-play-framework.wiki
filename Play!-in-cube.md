@@ -57,7 +57,7 @@
 - da sa na stackoverflowe najst co treba ak je problem.
 - komunita celkom OK
 
-
+- more API is Scala API, Java API is in some cases totally missing and you need use Scala instead of Java. (If you are Java developer like me you will be not so happy.)
 
 # Techie lunch #
 
