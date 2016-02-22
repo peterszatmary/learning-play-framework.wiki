@@ -55,4 +55,8 @@ Actually [Akka-HTTP](http://doc.akka.io/docs/akka-stream-and-http-experimental/1
 
 * By default is Play! intended work with short requests. If you have not, long request block the Akka component of Play! app. (Akka thread pool is saturating). It can be solved by [execution contexts](https://github.com/peterszatmary/learning-play-framework/wiki/Execution-context-in-Play!).
 
+* **Flash scope** take 2 requests. Use flash scopes for redirects and rendering errors.
+
+* **Session scope** for session uses Play! cokkies. That means that you have max. 4Kb memmory for session and your data are stored to client side in ecrypted form. Everything is Key, Value pair (Strings).
+
 * **Play! alternatives** [Spray](http://spray.io/introduction/), [Xitrum](https://github.com/xitrum-framework/xitrum) 
