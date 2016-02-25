@@ -75,4 +75,4 @@ Actually [Akka-HTTP](http://doc.akka.io/docs/akka-stream-and-http-experimental/1
 
 * stateless == thread safe
 
-* **Threaded vs. Evented servers** : **threaded** server gives for request thread from pool, when is done put thread back to pool. 1 thread per 1 request paradigm. Use blocking IO. **Evented** : have one thread/process per CPU core and uses non blocking IO. **In a threaded server, threads spend most of time idle and waiting on I/O. And thats the point !** Play! uses evented server.
+* **Threaded vs. Evented servers** : **threaded** server gives for request thread from pool, when is done put thread back to pool. 1 thread per 1 request paradigm. Use blocking IO. **Evented** : have one thread/process per CPU core and uses non blocking IO. **In a threaded server, threads spend most of time idle and waiting on I/O. And thats the point !** Play! uses [evented server](https://engineering.linkedin.com/play/play-framework-async-io-without-thread-pool-and-callback-hell).
