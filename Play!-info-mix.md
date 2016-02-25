@@ -64,3 +64,10 @@ Actually [Akka-HTTP](http://doc.akka.io/docs/akka-stream-and-http-experimental/1
 * [Creating standalone version of Play! app](https://www.playframework.com/documentation/2.1.x/ProductionDist)
 
 * **Play! alternatives** [Spray](http://spray.io/introduction/), [Xitrum](https://github.com/xitrum-framework/xitrum) 
+
+
+
+* ** Composition ** is very usefull and important behaviour or practice. Do complicated things like many easy and small stuffs.
+* In Java play you can use [composition](https://www.playframework.com/documentation/2.0/JavaActionsComposition).
+* In Scala is more easy do this because Java doesn’t support first class functions.
+* Composition can be done with [WS library](https://www.playframework.com/documentation/2.3.x/JavaWS) but is not so good because when you change your router you need to think about changing also WS calls urls.
