@@ -11,6 +11,7 @@
 * [Play framework and LinkeidIn](https://www.youtube.com/watch?v=4b1XLka0UIw)
 * [Play with linkedin](https://engineering.linkedin.com/play/play-framework-linkedin)
 * [How is Akka used in Play!] (http://stackoverflow.com/questions/22718905/how-is-akka-used-in-play)
+* [Play Framework: async I/O without the thread pool and callback hell](https://engineering.linkedin.com/play/play-framework-async-io-without-thread-pool-and-callback-hell)
 
 ##  Other links
 
