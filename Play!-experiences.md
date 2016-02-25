@@ -1,7 +1,7 @@
 # Play! experiences
 
 
-- rhino is slow, use node.js 
+- rhino is slow, use node.js instead
 - not so much learning sources. 
 - if you find books , tutorials than because of nature of Play! (no backward compatibility) became these informations sources quick old.
 - no backward compatibility between major version
