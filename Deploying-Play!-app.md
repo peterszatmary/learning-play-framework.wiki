@@ -15,6 +15,8 @@
 - ** packaging: ** use sbt plugin *sbt-native-packager* creates native packages for OS X, Windows, Linux ... 
 - [Deployment story 1](http://betacs.pro/blog/2013/08/03/deploying-play-apps/)
 - [Deploy to Cloud (Heroku)](https://github.com/peterszatmary/learning-play-framework/wiki/Deploy-Play!-application-to-Cloud-(Heroku))
+- need for a reverse proxy (nginx)
+- if you have more than one instance of your app, you need load balancer (nginx for example)
 
 
 
