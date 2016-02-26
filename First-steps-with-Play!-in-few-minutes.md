@@ -9,7 +9,7 @@
 
 you need in first place install [Scala plugin](https://plugins.jetbrains.com/plugin/?id=1347).
 
-![Scala idea plugin](https://github.com/peterszatmary/just-like-that/blob/master/learning-play/imgs/scala-idea-plugin.png)
+![Scala idea plugin](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/scala-idea-plugin.png)
 
 
 # Hello world Play app
