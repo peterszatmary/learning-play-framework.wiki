@@ -15,7 +15,6 @@ session.
 
 
 ```java
-
 play.crypto.secret = "lunchin_secret"
 ```
 
@@ -29,11 +28,9 @@ play.crypto.secret = "lunchin_secret"
 
 
 ```javacsript
-
 from:
 
 <script>alert("hello user");</script>
-
 
 to: 
 
@@ -63,28 +60,26 @@ You can turn of this perfect feature by **@@Html(..)**
 * **CSRF** : **precondition is logged on user !** CSRF just for parts of application where user is logged in !!!
 
 
-** Action based protection : **
+**Action based protection**
 
 **sbt.build**
 
 add dependecy module filters
 
 ```scala
-
 libraryDependencies ++= Seq(
   ....,
   filters
 )
 ```
 
-** Configuration **
+**Configuration**
 
 
 * in conf/application.conf
 * you can avoid it (my test was without it)
 
 ```java
-
 play.filters.csrf.token.name
 play.filters.csrf.cookie.name
 play.filters.csrf.cookie.secure
@@ -94,24 +89,23 @@ play.filters.csrf.body.bufferSize
 play.filters.csrf.token.sign
 ```
 
-** @RequireCSRFCheck **
+**@RequireCSRFCheck**
 
 - add on controller method that perform user input data 
 - perform CSRF check 
 
-** @AddCSRFToken **
+**@AddCSRFToken**
 
 - add to method that is responsible for rendering the forms
 -  it generates a CSRF token if not already present on the incoming request
 
 
 
-** View forms : **
+**View forms**
 
 * In your forms you need **enctype="multipart/form-data"** and action add in **@helper.CSRF(..)** call
 
 ```scala
-
 <form action="@helper.CSRF(routes.controller.method)" method="post" enctype="multipart/form-data">
 ```
 
@@ -119,7 +113,6 @@ It will generate url like this for example:
 
 
 ```java
-
 /method?csrfToken=992d0ffd05ea9732909ee9c9d516da4f9ee7f854-1442319278430-d0e8ce249eb1eaf4ad3abb9f
 ```
 
@@ -127,7 +120,6 @@ You can see better here :
 
 
 ```java
-
 <form action="/method?csrfToken=992d0ffd05ea9732909ee9c9d516da4f9ee7f854-1442319278430-d0e8ce249eb1eaf4ad3abb9f" method="post" enctype="multipart/form-data">
 ```
 
