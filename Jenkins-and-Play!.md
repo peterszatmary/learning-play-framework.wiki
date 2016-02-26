@@ -52,9 +52,10 @@ _Manage Jenkins -> Manage Plugins -> Available_
 * jdk 8 (you must install it also in your computer)
 * sbt (you must install it also in your computer : if your play development works you have it already. Just try to find it.)
 
-![jdk8jenkins.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/jdk8-jenkins.png)
+![jdk8jenkins.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/jenkins-and-play/jdk8-jenkins.png)
 
-![sbtjenkins.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/sbt-jenkins.png)
+![sbtjenkins.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/jenkins-and-play//sbt-jenkins.png)
+
 
 
 
