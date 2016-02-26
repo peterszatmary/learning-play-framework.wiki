@@ -40,7 +40,7 @@ java -jar /usr/share/jenkins/jenkins.war --httpPort=8888
 
 Picture under is ilustrative with gatling but the same way you can find also sbt plugin !
 
-![gatling jenkins plugin.png](https://github.com/peterszatmary/learning-play-framework/blob/master/images/jenkins-and-play/gatling-jenkins-plugin.png)
+![gatling jenkins plugin.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/jenkins-and-play/gatling-jenkins-plugin.png)
 
 
 ### Configure Jenkins ###
@@ -52,9 +52,9 @@ _Manage Jenkins -> Manage Plugins -> Available_
 * jdk 8 (you must install it also in your computer)
 * sbt (you must install it also in your computer : if your play development works you have it already. Just try to find it.)
 
-![jdk8jenkins.png](https://github.com/peterszatmary/learning-play-framework/blob/master/images/jenkins-and-play/jdk8-jenkins.png)
+![jdk8jenkins.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/jdk8-jenkins.png)
 
-![sbtjenkins.png](https://github.com/peterszatmary/learning-play-framework/blob/master/images/jenkins-and-play/sbt-jenkins.png)
+![sbtjenkins.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/sbt-jenkins.png)
 
 
 
@@ -63,7 +63,7 @@ _Manage Jenkins -> Manage Plugins -> Available_
 
 _New Item -> Freestyle project_
 
-![freestyle.png](https://github.com/peterszatmary/learning-play-framework/blob/master/images/jenkins-and-play/freestyle-jenkins.png)
+![freestyle.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/freestyle-jenkins.png)
 
 Now use SBT and jdk 8 from Jenkins configuration.
 
@@ -78,7 +78,7 @@ use any combination that you need with Jenkins. On picture you can see : **clean
  flag turns off the colour formatting, making test output legible in log files. 
 
 
-![sbtii.png](https://github.com/peterszatmary/learning-play-framework/blob/master/images/jenkins-and-play/sbt-jenkins-2.png)
+![sbtii.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/jenkins-and-play/sbt-jenkins-2.png)
 
 
 
@@ -86,5 +86,4 @@ use any combination that you need with Jenkins. On picture you can see : **clean
 
 
 ![resultplayjenkins.png](https://bitbucket.org/repo/Xdga8g/images/747823203-resultplayjenkins.png)
-
 
