@@ -35,4 +35,4 @@ GET         /scala    @controllers.Application.scala()
 ## Result ##
 
 
-![Scala in Java](https://github.com/peterszatmary/learning-play-framework/blob/master/images/scalainjava.png)
+![Scala in Java](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/scalainjava.png)
