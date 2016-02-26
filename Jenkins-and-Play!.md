@@ -64,7 +64,7 @@ _Manage Jenkins -> Manage Plugins -> Available_
 
 _New Item -> Freestyle project_
 
-![freestyle.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/freestyle-jenkins.png)
+![freestyle.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/jenkins-and-play/freestyle-jenkins.png)
 
 Now use SBT and jdk 8 from Jenkins configuration.
 
