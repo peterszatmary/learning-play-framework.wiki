@@ -128,7 +128,7 @@ You can see better here :
 
 * **If play recognize bad token (hacking purposes)** :
 
-![Security unauthorized](https://github.com/peterszatmary/learning-play-framework/blob/master/images/security/unauthorized-play.png)
+![Security unauthorized](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/security/unauthorized-play.png)
 
 * **How i tested it**
 
