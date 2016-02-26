@@ -10,16 +10,16 @@ We need
 
 _Go to Edit > configurations_ 
 
-![debugging in play!](https://github.com/peterszatmary/learning-play-framework/blob/master/images/debugging/debug-play-1.png)
+![debugging in play!](https://github.com/peterszatmary/just-like-that/blob/master/images/learning-play/debugging/debug-play-1.png)
 
 
 _Add new Configuration > Remote_
 
 
-![debugging in play!](https://github.com/peterszatmary/learning-play-framework/blob/master/images/debugging/debug-play-2.png)
+![debugging in play!](https://github.com/peterszatmary/just-like-that/blob/master/images/learning-play/debugging/debug-play-2.png)
 
 
-![debugging in play!](https://github.com/peterszatmary/learning-play-framework/blob/master/images/debugging/debug-play-3.png)
+![debugging in play!](https://github.com/peterszatmary/just-like-that/blob/master/images/learning-play/debugging/debug-play-3.png)
 
 
 ## Remote debugging in console: ##
