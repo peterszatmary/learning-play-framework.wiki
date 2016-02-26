@@ -86,5 +86,5 @@ use any combination that you need with Jenkins. On picture you can see : **clean
 ### Result ###
 
 
-![resultplayjenkins.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/jenkins-and-play/playjenkins.png)
+![resultplayjenkins.png](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/jenkins-and-play/result-play-jenkins.png)
 
