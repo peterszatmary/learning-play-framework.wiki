@@ -22,7 +22,6 @@ play.i18n.langs = [ "sk","en" ]
 ### Slovak mutation in file messages.sk
 
 ```scala
-
 Scala
 index.title=: Vitajte !
 index.text.welcome=Vitajte !
@@ -69,7 +68,6 @@ Application.changeLang("en")
 Change to slovak
 
 ```java
-	
 Application.changeLang("sk")
 ```
 
@@ -80,6 +78,6 @@ For more information please see [Play! documentation about i18n](https://www.pla
 
 Illustration photos :
 
-![Slovak mutation](https://github.com/peterszatmary/learning-play-framework/blob/master/images/i18n/sk-i18n-play.png)
+![Slovak mutation](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/i18n/sk-i18n-play.png)
 
-![English mutation](https://github.com/peterszatmary/learning-play-framework/blob/master/images/i18n/en-i18n-play.png)
+![English mutation](https://github.com/peterszatmary/just-like-that/blob/master/imgs/learning-play/i18n/en-i18n-play.png)
