@@ -132,4 +132,4 @@ You can see better here :
 
 * **How i tested it**
 
-* i added @RequireCSRFCheck to method but in wiew i dont added @helper.CSRF (can be OK ?)
+* i added @RequireCSRFCheck to method but in wiew i didnt add @helper.CSRF (can be OK ?)
