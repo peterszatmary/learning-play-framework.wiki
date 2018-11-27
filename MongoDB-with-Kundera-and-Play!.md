@@ -6,7 +6,7 @@
 The key motivation was have standard JPA layer (Kundera) with nosql database (Mongo DB), because you will have ability to change in future Mongo DB to standard DB vendor without big changes in your Kundera/JPA layer.
 
 
-## Subor conf/META-INF/persistence.xml. ##
+## File conf/META-INF/persistence.xml. ##
 
 ```xml
 
@@ -32,7 +32,7 @@ The key motivation was have standard JPA layer (Kundera) with nosql database (Mo
 </persistence>
 ```
 
-## Subor build.sbt ##
+## File build.sbt ##
 
 
 ```scala
@@ -52,7 +52,7 @@ libraryDependencies ++= Seq(
 
 ```
 
-## Entita User ##
+## Entity User ##
 
 
 ```java
@@ -96,7 +96,7 @@ public class User {
 ```
 
 
-## Metoda do controllera ##
+## Controller method ##
 
 
 ```java
@@ -124,7 +124,7 @@ public class Application extends Controller {
 }
 ```
 
-## Layer navyse ##
+## Additional layer ##
 
 
 ```java
