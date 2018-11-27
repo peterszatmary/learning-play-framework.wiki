@@ -38,7 +38,7 @@ public class LogPerformanceInterceptor extends Action.Simple {
 on class level = for all controller methods
 on method level = for one controller method
 
-In @With anotation ca be 1 .. N interceptors.
+@With anotation can contain 1 .. N interceptors.
 
 ```java
 
